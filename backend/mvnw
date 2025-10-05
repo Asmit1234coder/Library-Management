@@ -1,0 +1,12 @@
+
+#!/bin/sh
+# ----------------------------------------------------------------------------
+# Maven Start Up Batch script
+# ----------------------------------------------------------------------------
+
+if [ -z "$MAVEN_OPTS" ] ; then
+  MAVEN_OPTS=""
+fi
+
+BASE_DIR=`dirname $0`
+exec java $MAVEN_OPTS -cp "$BASE_DIR/.mvn/wrapper/maven-wrapper.jar" -Dmaven.multiModuleProjectDirectory=$BASE_DIR org.apache.maven.wrapper.MavenWrapperMain "$@"
